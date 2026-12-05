@@ -1,0 +1,55 @@
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* The palette the team supplied: creamy linen, pure white, plum berry, warm coral, soft blush, espresso ink. */
+  --color-paper: #FCF9F6;
+  --color-surface: #FFFFFF;
+  --color-paper-2: #F5E6E8;
+  --color-paper-3: oklch(88.5% 0.03 355);
+  --color-ink: #261C21;
+  --color-ink-2: oklch(34% 0.025 350);
+  --color-muted: oklch(48% 0.025 350);
+  --color-rule: oklch(88% 0.014 350);
+  --color-accent: #6B3E52;
+  --color-accent-deep: oklch(31% 0.065 350);
+  --color-accent-soft: oklch(90% 0.035 350);
+  --color-accent-ink: oklch(99% 0.004 350);
+  --color-coral: #E07A5F;
+  --color-coral-deep: oklch(50% 0.14 35);
+  --color-coral-soft: oklch(93% 0.04 45);
+  --color-focus: oklch(44% 0.13 350);
+  --color-error: oklch(50% 0.19 27);
+  --color-error-soft: oklch(94% 0.035 25);
+  --color-error-ink: oklch(99% 0.006 27);
+  --color-success: oklch(45% 0.1 155);
+  --color-success-soft: oklch(94% 0.04 155);
+  --color-scrim: oklch(20% 0.02 350 / 0.5);
+  /* Pale tints for trays and tiles. A tint names a kind of thing, never a state. */
+  --tint-blush: #F5E6E8;
+  --tint-peach: oklch(93.5% 0.04 55);
+  --tint-sand: oklch(94% 0.03 88);
+  --tint-sage: oklch(94% 0.03 150);
+  --tint-sky: oklch(94% 0.025 235);
+  --glint: oklch(100% 0 0);
+
+  --font-display: var(--ff-display), "Schibsted Grotesk", ui-sans-serif, sans-serif;
+  --font-body: var(--ff-body), "Instrument Sans", ui-sans-serif, sans-serif;
+  --font-outlier: var(--ff-mono), "DM Mono", ui-monospace, monospace;
+  --radius-card: 14px; --radius-input: 10px; --radius-pill: 999px; --radius-phone: 40px; --radius-screen: 30px; --rule-hair: 1px;
+  --shadow-card: 0 1px 2px oklch(30% 0.03 350 / 0.07), 0 20px 40px -24px oklch(35% 0.06 350 / 0.28);
+  --shadow-lift: 0 1px 1px oklch(30% 0.03 350 / 0.1), 8px 18px 28px -14px oklch(34% 0.06 350 / 0.26), 18px 40px 60px -30px oklch(36% 0.07 350 / 0.26);
+  --tracking-display: -0.03em; --display-weight: 700;
+  --control: 44px; --control-lg: 52px; --tabbar: 68px;
+}
+
+/* Small screens. These live here, outside the base layer, so they can override the values above. */
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }

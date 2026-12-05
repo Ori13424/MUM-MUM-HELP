@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.hallmark/
+
+# Kept on this computer only: notes, documents, the pitch deck and tool settings
+*.md
+*.pdf
+pitch-deck/
+.impeccable/
+.claude/
+.env*
+
+# A product picture that no page uses
+public/screens/doctor-record.png
